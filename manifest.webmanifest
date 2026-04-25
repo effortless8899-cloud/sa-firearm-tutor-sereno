@@ -1,0 +1,35 @@
+{
+  "name": "SA Firearm Law Tutor (Offline)",
+  "short_name": "FirearmTutor",
+  "start_url": "./index.html#/library",
+  "display": "standalone",
+  "background_color": "#03010F",
+  "theme_color": "#03010F",
+  "description": "Offline, source-only tutor + quizzes from your own images.",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
